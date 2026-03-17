@@ -117,6 +117,7 @@ The dataset is composed of **synthetic production-like logs** including:
 ```bash
 cd scripts
 python generate_training_data.py
+python get_cleaned_training_data.py
 ```
 
 Dataset saved to:
@@ -132,7 +133,7 @@ LoRA allows fine‑tuning a large model by only training <1% of its parameters.
 
 ## ▶ Start Training
 ```bash
-python scripts/train_tiny_llama_lora.py
+python scripts/training_with_cleaned_data.py
 ```
 
 The script performs:
